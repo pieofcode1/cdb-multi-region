@@ -10,8 +10,8 @@ What this proves:
   • You can control which region serves a read by setting the preferred list.
 """
 
-import config
-from cosmos_client_factory import get_client, get_container
+from demos.cosmosdb import config
+from demos.cosmosdb.client_factory import get_client, get_container
 from helpers import (
     banner, sub_banner, success, info,
     print_table, new_id, utcnow_iso, timed_call,

@@ -4,9 +4,10 @@ Useful if you want pre-existing data before running demos.
 """
 
 import random
-from cosmos_client_factory import get_client, get_container
+
+from demos.cosmosdb import config
+from demos.cosmosdb.client_factory import get_client, get_container
 from helpers import banner, sub_banner, success, info, new_id, utcnow_iso, print_table
-import config
 
 
 PRODUCTS = [

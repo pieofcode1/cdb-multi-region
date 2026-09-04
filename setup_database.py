@@ -3,9 +3,9 @@ Setup script – creates the Cosmos DB database and container.
 Run this once before executing any demos.
 """
 
-from cosmos_client_factory import ensure_database_and_container
+from demos.cosmosdb import config
+from demos.cosmosdb.client_factory import ensure_database_and_container
 from helpers import banner, success, info
-import config
 
 
 def main():

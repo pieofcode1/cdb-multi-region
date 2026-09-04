@@ -3,9 +3,9 @@ Cleanup – deletes the demo database and all its data.
 Run this after the demo to avoid ongoing charges.
 """
 
-from cosmos_client_factory import get_client
+from demos.cosmosdb import config
+from demos.cosmosdb.client_factory import get_client
 from helpers import banner, success, info, warn
-import config
 
 
 def main():

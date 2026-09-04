@@ -18,8 +18,8 @@ manual) is controlled at the Cosmos DB account level in the Azure portal.
 
 import time
 
-import config
-from cosmos_client_factory import get_client, get_container
+from demos.cosmosdb import config
+from demos.cosmosdb.client_factory import get_client, get_container
 from helpers import (
     banner, sub_banner, success, info, warn,
     print_table, new_id, utcnow_iso, timed_call,
